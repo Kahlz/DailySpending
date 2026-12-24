@@ -1,5 +1,9 @@
 # Daily Spending
 
+<p align="center">
+  <img src="app_icon.png" width="120" alt="Daily Spending app icon">
+</p>
+
 Daily expense tracker for Android. Single `index.html` wrapped in a WebView, localStorage, dark OLED theme.
 
 ## Features
