@@ -1,27 +1,34 @@
 # Daily Spending
 
-Daily expense tracker with today/previous-day lists. Single `index.html`, dark OLED theme, localStorage.
+Daily expense tracker for Android. Single `index.html` wrapped in a WebView, localStorage, dark OLED theme.
 
 ## Features
 
 - Add expense: description + amount (Rp)
-- Today list + previous days list
+- Today and previous days lists
 - Delete entries
 - Data in `localStorage`
 
-## Tech
-
-- Vanilla HTML / CSS / JS, no framework, no build step
-- Android: WebView wrapper around `index.html`
-
 ## Run
 
-Open `index.html` in a browser, or install the APK.
+Install the debug APK:
 
-## Build APK
+`app/build/outputs/apk/debug/app-debug.apk`
+
+## Build
+
+Requires Android SDK and JDK (Android Studio JBR works). Set `JAVA_HOME` and run:
 
 ```
 gradle :app:assembleDebug
 ```
 
-APK: `app/build/outputs/apk/debug/app-debug.apk`
+Set `sdk.dir` in `local.properties` with forward slashes:
+
+```
+sdk.dir=C:/Users/YOURNAME/AppData/Local/Android/Sdk
+```
+
+## Web
+
+Open `index.html` in a browser to use it without the APK.
